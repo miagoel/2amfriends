@@ -1,0 +1,1336 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d9" for="edge" attr.name="timestamp" attr.type="string" />
+  <key id="d8" for="node" attr.name="respondent" attr.type="boolean" />
+  <key id="d7" for="node" attr.name="timestamp" attr.type="string" />
+  <key id="d6" for="node" attr.name="mess" attr.type="string" />
+  <key id="d5" for="node" attr.name="hostels_str" attr.type="string" />
+  <key id="d4" for="node" attr.name="pors" attr.type="string" />
+  <key id="d3" for="node" attr.name="degree" attr.type="string" />
+  <key id="d2" for="node" attr.name="dept" attr.type="string" />
+  <key id="d1" for="node" attr.name="batch" attr.type="string" />
+  <key id="d0" for="node" attr.name="name" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="ME24B155">
+      <data key="d0">Secondary Bridge Mech24</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Intermediate Outbreak Vector</data>
+      <data key="d5">Mandakini B</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 15:46:00</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ORIGIN">
+      <data key="d0">ORIGIN</data>
+      <data key="d1">Origin</data>
+      <data key="d8">False</data>
+    </node>
+    <node id="ME26B105">
+      <data key="d0">Secondary Bridge Freshie26</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Intermediate Outbreak Vector</data>
+      <data key="d5">Mandakini B</data>
+      <data key="d6">Shree Raja Rajeshwari</data>
+      <data key="d7">2026-09-30 15:47:00</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EP23B050">
+      <data key="d0">Laya</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">EP</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">evolve, oratory club</data>
+      <data key="d5">Bhadra</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 15:49:10</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME24B133">
+      <data key="d0">Varshini</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Quiz club, shaastra evolve, ibot</data>
+      <data key="d5">Bhadra</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 15:51:14</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BE23B030">
+      <data key="d0">Eswar</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">BE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Head ,coord, pm of biotech club, core of pbs</data>
+      <data key="d5">Jamuna</data>
+      <data key="d6">Shree Raja Rajeshwari</data>
+      <data key="d7">2026-09-30 15:51:36</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD23B015">
+      <data key="d0">Ridhima</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">iGEM, Placement team</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-09-30 15:52:14</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD24B010">
+      <data key="d0">Karthik A P</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Igem, techsoc</data>
+      <data key="d5">Cauvery, Mandakini A, Tapti</data>
+      <data key="d6">Sri Guru Raghavendra</data>
+      <data key="d7">2026-09-30 15:59:39</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CE24B057">
+      <data key="d0">Dhairya Gandhi</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">CE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Avishkar, Evolve, Maths Club</data>
+      <data key="d5">Cauvery, Jamuna, Mandakini B</data>
+      <data key="d6">Protein</data>
+      <data key="d7">2026-09-30 16:11:00</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD23B031">
+      <data key="d0">Veeranatesan S</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Biotech club, Project member, IViL, Design PoC</data>
+      <data key="d5">Brahmaputra, Cauvery, Godavari, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 16:12:54</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CH24B020">
+      <data key="d0">Ragu</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">CH</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Shaastra, E-cell, IFSA</data>
+      <data key="d5">Cauvery, Mandakini B, Narmada</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 16:14:12</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EE25B007">
+      <data key="d0">Ajay</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">EE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">WGC Coordinator</data>
+      <data key="d5">Brahmaputra, Mandakini B</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 16:15:09</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD24B024">
+      <data key="d0">Kavya Shukla</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Evolve, placement team, cfi</data>
+      <data key="d5">Bhadra</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:17:05</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MM24B012">
+      <data key="d0">Rucha</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">MM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Ecell AM, Inter IIT sports, Lifeskills mentor, IFSA</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:18:09</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MM24B053">
+      <data key="d0">Smiti</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d8">True</data>
+      <data key="d2">MM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Shaastra Spons Coord, AI Club DC</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 18:21:42</data>
+    </node>
+    <node id="BS24B005">
+      <data key="d0">Anika</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">BS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">AI Club Coord, Biogen Coord, Evolve vol, Ai club dc</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:21:35</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CE23B013">
+      <data key="d0">Raghava Sriman</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">CE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Placement Team , GHC , CEA , Hostel Secretary , Mitr</data>
+      <data key="d5">Cauvery, Godavari, Mandakini B</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-09-30 16:21:44</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD23B034">
+      <data key="d0">Kedar DHEPE</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d8">True</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Dl,t5e,saathi, pragati,ppc</data>
+      <data key="d5">Brahmaputra, Godavari, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 17:07:06</data>
+    </node>
+    <node id="MD23B035">
+      <data key="d0">Rishi Ramachandran</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Drama, Physics guild</data>
+      <data key="d5">Brahmaputra, Godavari, Mandakini B</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-09-30 16:24:01</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EP24B002">
+      <data key="d0">aditya</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">EP</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">cysec guild lead, cysec strat, cysec coord, oratory club coord, informals dc</data>
+      <data key="d5">Cauvery, Ganga, Mandakini B</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-09-30 16:24:33</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BS24B036">
+      <data key="d0">Tej</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">BS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">igem vamnam</data>
+      <data key="d5">Cauvery, Mandakini B, Tapti</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:29:02</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AM25B102">
+      <data key="d0">Anand Pattathil</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Sahaay DC, Envisage PM</data>
+      <data key="d5">Cauvery, Mandakini B</data>
+      <data key="d6">Protein</data>
+      <data key="d7">2026-09-30 16:30:09</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EE24B059">
+      <data key="d0">Sachin P</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">EE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Cysec DC , Ibot PL , Ibot Head</data>
+      <data key="d5">Cauvery, Mandakini B, Saraswathi</data>
+      <data key="d6">Food Sutra</data>
+      <data key="d7">2026-09-30 16:33:50</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CS23B062">
+      <data key="d0">Srivats</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">CS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Narmada LitSec, QC coord, WGC coord</data>
+      <data key="d5">Cauvery, Mandakini B, Narmada</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 16:35:25</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AM25B103">
+      <data key="d0">Anuva Jain</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Shaastra spons vol, shaastra evolve coord, aero club</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">Protein</data>
+      <data key="d7">2026-09-30 16:36:09</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="NA25B021">
+      <data key="d0">Dev Narayan V</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">NA</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">QC coord and DC, WGC coord and DC, Saarang Lit arts Vol, Shaastra DAM vol, Saathi mentor</data>
+      <data key="d5">Cauvery, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 16:39:11</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ED25B036">
+      <data key="d0">Nikilesh G K</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">ED</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Aaj ka mera hai, kal ka tera hai</data>
+      <data key="d5">Cauvery, Mandakini B</data>
+      <data key="d6">Sri Guru Raghavendra</data>
+      <data key="d7">2026-09-30 16:40:35</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="NA25B005">
+      <data key="d0">Akhilan Ramesh</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">NA</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Evolve qc wgc</data>
+      <data key="d5">Cauvery, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 16:41:43</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CH23B028">
+      <data key="d0">Raghav Chaudhary</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">CH</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Case Guild, Case Club, E Cell CR</data>
+      <data key="d5">Cauvery, Mandakini B, Saraswathi</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 16:43:01</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME24B150">
+      <data key="d0">Sachika</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">IITM TV CC, Bhadra Sports Sec, Case Club SA, Saarang Media Super Coord</data>
+      <data key="d5">Bhadra</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 16:45:36</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AM25B129">
+      <data key="d0">Rithiha</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">HL, IBot PM , E-Cell CR</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:45:44</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B169">
+      <data key="d0">Hema</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Programming club, comedy club, techsec-sharav</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:45:56</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE23B013">
+      <data key="d0">Kishorekumar S</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">AE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">nan</data>
+      <data key="d5">Brahmaputra, Jamuna, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 16:47:56</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME26B137">
+      <data key="d0">Vaishnavi S D</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Tensors Jr.exec</data>
+      <data key="d5">Swarnamukhi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:48:52</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MM24B043">
+      <data key="d0">Ridhima Mittal</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">MM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Oc, drama</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 16:48:58</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AM25B135">
+      <data key="d0">Outlier Milkshake</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">MYB (Mind Your Business)</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">Firstman Management</data>
+      <data key="d7">2026-09-30 16:50:08</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD24B001">
+      <data key="d0">AkhilanS K</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">SAATHI MENTOR, LIFE SKILL MENTOR, MITR COORDINATOR</data>
+      <data key="d5">Cauvery, Mandakini A, Tapti</data>
+      <data key="d6">Sri Guru Raghavendra</data>
+      <data key="d7">2026-09-30 16:50:17</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="PH22B001">
+      <data key="d0">Shrey Ramanujam</data>
+      <data key="d1">Batch 2022</data>
+      <data key="d2">PH</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Drama, physics guild, Anveshak, so many more</data>
+      <data key="d5">Brahmaputra, Mandakini B, Tapti</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 16:53:26</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD24B006">
+      <data key="d0">Bharathi Sankar R</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">IViL design Coord, OC vol, PPC vol, Shaastra Workshop Vol, Mitr Design Coord, Saarang design Head</data>
+      <data key="d5">Cauvery, Mandakini A, Tapti</data>
+      <data key="d6">Firstman Management</data>
+      <data key="d7">2026-09-30 16:54:21</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME26B116">
+      <data key="d0">Shrinithi K</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Tensors</data>
+      <data key="d5">Swarnamukhi</data>
+      <data key="d6">Food Sutra</data>
+      <data key="d7">2026-09-30 16:55:07</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EE23B011">
+      <data key="d0">Aryaman Rathore</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">EE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Saathi DepRep, EEA Coordinator</data>
+      <data key="d5">Cauvery, Ganga, Mandakini B</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-09-30 17:00:01</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME26B106">
+      <data key="d0">srushanth vepakomma</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">None I am freshie will try out later</data>
+      <data key="d5">Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 17:01:53</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME26B104">
+      <data key="d0">S Arun Prasad</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Finance club DC</data>
+      <data key="d5">Mandakini B</data>
+      <data key="d6">Shree Raja Rajeshwari</data>
+      <data key="d7">2026-09-30 17:02:21</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME24B099">
+      <data key="d0">Devika Aravind</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Saarang sponsorship, 180DC, case guild leader, IFSA, GHC</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">Sri Guru Raghavendra</data>
+      <data key="d7">2026-09-30 17:09:13</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BS23B008">
+      <data key="d0">Sidharth Balaji Sridharan</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">BS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Ahh hell nah</data>
+      <data key="d5">Brahmaputra, Jamuna, Mandakini B</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-09-30 17:15:15</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="NA24B035">
+      <data key="d0">Gunin Midha</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">NA</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Quiz club coordinator</data>
+      <data key="d5">Brahmaputra, Ganga, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 17:17:27</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B159">
+      <data key="d0">Arshiya Singh</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">GHC head, CR Ecell, Avanti, iBot member</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 17:21:25</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B154">
+      <data key="d0">Aiyana Shukla</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">IPR</data>
+      <data key="d5">Swarnamukhi</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 17:26:03</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B185">
+      <data key="d0">Spoorthy</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Corporate Relations, E-Cell, GHC</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 17:32:23</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EE24B001">
+      <data key="d0">Abhay Gokhale</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">EE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Shaastra Evolve Coord, Quiz Club DC, Avishkar Electrical Systems Engineer</data>
+      <data key="d5">Cauvery, Mandakini B, Saraswathi</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-09-30 17:37:19</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="NA23B014">
+      <data key="d0">Aarav Patel</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">NA</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">E Cell - CR</data>
+      <data key="d5">Alakananda, Cauvery, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 17:39:02</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MM23B080">
+      <data key="d0">Sadhya</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">MM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">OC DC, Coordinator, Head; Shaastra Evolve volunteer, Spotlight Coordinator; ECell CR AM; Physics Guild Member; QC, WGC, Drama (Inter IIT Street Play) Contingent Member</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">Rassense</data>
+      <data key="d7">2026-09-30 17:40:00</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ED25B027">
+      <data key="d0">Madhura</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">ED</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Swarna Social Secretary, CR AM, CR Manager, ibot project member, evolve vol</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 17:51:10</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME26B107">
+      <data key="d0">Siddhartha Samudrala</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Nothing</data>
+      <data key="d5">Mandakini B</data>
+      <data key="d6">Shree Raja Rajeshwari</data>
+      <data key="d7">2026-09-30 17:51:12</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BE24B038">
+      <data key="d0">Sanjana</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">BE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Avanti Mentor, IITMPD Associate, Evolve vol, Saarang spotlight vol, iGEM Dry Lab Member, Carebot Project Member, Coordinator - Evolve, Head - Evolve, Oratory Club Coordinator</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 17:59:45</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CE24B036">
+      <data key="d0">Aditya Chaudhary</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">CE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">E-Cell Impact Ventures Core and Corporate Relations Manager, Ibot DC, Saarang GDM vol</data>
+      <data key="d5">Cauvery, Jamuna, Mandakini B</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 18:02:58</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME24B126">
+      <data key="d0">V. Lohitha</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Team Anveshak</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-09-30 18:05:30</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AM25B128">
+      <data key="d0">Rishi</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AM</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">ai club dc, ai club coord, ai club pm, sahaay dc, ibot pm, amsa ir core.</data>
+      <data key="d5">Cauvery, Mandakini B</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 18:08:35</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EE23B110">
+      <data key="d0">Ishaan Seth</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">EE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Envisage - Coordinator, Manager</data>
+      <data key="d5">Cauvery, Ganga, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 18:19:11</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME26B102">
+      <data key="d0">Rudra Spartacus</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">I've been pa to myself</data>
+      <data key="d5">Mandakini B</data>
+      <data key="d6">Shree Raja Rajeshwari</data>
+      <data key="d7">2026-09-30 18:23:44</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B172">
+      <data key="d0">Kanishka Pareta</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Placement Team, Shaastra</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">Sri Guru Raghavendra</data>
+      <data key="d7">2026-09-30 19:01:18</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BE24B015">
+      <data key="d0">Tia Anand</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">BE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">IGEM member and head, Avanti mentor</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 19:44:26</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BS22B001">
+      <data key="d0">Alan Royce Gabriel</data>
+      <data key="d1">Batch 2022</data>
+      <data key="d2">BS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Abhiyaan, Igem, SOC</data>
+      <data key="d5">Brahmaputra, Godavari, Mandakini B</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-09-30 19:58:17</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME24B156">
+      <data key="d0">Sarvesh</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">DC in ibot and horizon, Propulsion Member in Team Abhyday, Lifeskills Mentor</data>
+      <data key="d5">Alakananda, Cauvery, Krishna, Mandakini B</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 20:49:00</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME24B153">
+      <data key="d0">Sanjay</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">iBot</data>
+      <data key="d5">Alakananda, Brahmaputra, Cauvery, Mandakini B</data>
+      <data key="d6">Sri Guru Raghavendra</data>
+      <data key="d7">2026-09-30 20:50:22</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CE24B055">
+      <data key="d0">Nitish</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">CE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Envisage Core</data>
+      <data key="d5">Cauvery, Jamuna, Mandakini B</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-09-30 20:57:12</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EP24B039">
+      <data key="d0">Sriram</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">EP</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Envisage, Math Club, Aero Club</data>
+      <data key="d5">Brahmaputra, Cauvery, Ganga, Mandakini B</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-09-30 21:01:42</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EE25B055">
+      <data key="d0">Hasini</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">EE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Saarang Ambience Volunteer, Project member envisage</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-09-30 21:02:14</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CE24B096">
+      <data key="d0">P Kuswanth Sai Reddy</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">CE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Cfi lead, Shaastra head, Cea head, Saathi mentor</data>
+      <data key="d5">Cauvery, Jamuna, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-09-30 21:16:23</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ED24B054">
+      <data key="d0">Karthik Rishi J</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">ED</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Envisage XR (DC, Coord, Manager), Gamedev Guild, Saathi</data>
+      <data key="d5">Cauvery, Jamuna, Krishna, Mandakini B</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-09-30 21:25:23</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CS24B062">
+      <data key="d0">Yatharth</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">CS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Shaastra SnE coord, OC associate and coord, CySec coord</data>
+      <data key="d5">Brahmaputra, Godavari, Mandakini B</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-09-30 22:30:42</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B073">
+      <data key="d0">Shwetha V</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Samskrtasamiti, abhiyaan, evolve, writing club, eclub, pdc</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-09-30 22:41:12</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EP22B024">
+      <data key="d0">C Shankaranarayanan</data>
+      <data key="d1">Batch 2022</data>
+      <data key="d2">EP</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Classical Arts Club Coordinator, Writing Club Contingent Member, WGC Contingent Member, SaṃskṛtaSamiti Head</data>
+      <data key="d5">Brahmaputra, Mandakini B, Tapti</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-09-30 23:05:27</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME26B136">
+      <data key="d0">Vaishnav E N K</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">none</data>
+      <data key="d5">Mandakini B</data>
+      <data key="d6">Rassense</data>
+      <data key="d7">2026-10-01 00:19:31</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B014">
+      <data key="d0">Ankit Ghosh</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Raftar, Oratory Club</data>
+      <data key="d5">Cauvery, Mandakini B, Tapti</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-10-01 01:51:51</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BE24B028">
+      <data key="d0">Lino Joseph</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">BE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">E-cell AM, Abhiyaan team</data>
+      <data key="d5">Brahmaputra, Cauvery, Mandakini B, Tapti</data>
+      <data key="d6">Prism</data>
+      <data key="d7">2026-10-01 06:39:28</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE25D012">
+      <data key="d0">Kuldeep</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AE</data>
+      <data key="d3">Ph.D.</data>
+      <data key="d4">Nope</data>
+      <data key="d5">Mahanadhi</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-10-01 07:21:45</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE25D406">
+      <data key="d0">Roshni E</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AE</data>
+      <data key="d3">Ph.D.</data>
+      <data key="d4">Nothing</data>
+      <data key="d5" />
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-10-01 07:39:32</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE25S018">
+      <data key="d0">Naagamani V</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AE</data>
+      <data key="d3">M.S. Research</data>
+      <data key="d4">-</data>
+      <data key="d5">Tunga</data>
+      <data key="d6">Firstman Management</data>
+      <data key="d7">2026-10-01 08:20:56</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AM25S005">
+      <data key="d0">KAILAASH RM</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AM</data>
+      <data key="d3">M.S. Research</data>
+      <data key="d4">AMSA - ACADEMIC AFFAIRS SECRETARY, RAS - SDC R PLACEMENT PREPARATION TEAM COORDINATOR</data>
+      <data key="d5" />
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-10-01 08:41:05</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE25S028">
+      <data key="d0">Nishith Dewangan</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AE</data>
+      <data key="d3">M.S. Research</data>
+      <data key="d4">Placement RV POC</data>
+      <data key="d5">Krishna, Pampa</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-10-01 11:15:43</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE24S021">
+      <data key="d0">A B Keshav Kumar</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">AE</data>
+      <data key="d3">M.S. Research</data>
+      <data key="d4">PG Head Aerospace Engineering Association, General Secretary Pampa hostel</data>
+      <data key="d5">Krishna, Pampa</data>
+      <data key="d6">Shree Raja Rajeshwari</data>
+      <data key="d7">2026-10-01 11:18:42</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="EP24B022">
+      <data key="d0">Akshara Uppuluri</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">EP</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Avanti mentor; Aero club dc, pm, head; oratory club coord, head, contingent member</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-10-01 11:51:18</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="MD24B021">
+      <data key="d0">Adrija Biswas</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">MD</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Project strategist, Biotech club, Shaastra Biogen, Saarang LitArts, WGC, Vannam</data>
+      <data key="d5">Swarnamukhi, Bhadra</data>
+      <data key="d6">Rassense</data>
+      <data key="d7">2026-10-01 11:53:52</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="NA24B016">
+      <data key="d0">Rudrakshi Bhadoo</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">NA</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">envisage, placement team, department media body head</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-10-01 12:50:49</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE26D405">
+      <data key="d0">Hari Akshay S K</data>
+      <data key="d1">Batch 2026</data>
+      <data key="d2">AE</data>
+      <data key="d3">Ph.D.</data>
+      <data key="d4">nan</data>
+      <data key="d5" />
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-10-01 12:52:46</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME23B248">
+      <data key="d0">aditi</data>
+      <data key="d1">Batch 2023</data>
+      <data key="d2">ME</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">T5e press correspondent, math club strat</data>
+      <data key="d5">Swarnamukhi, Bhadra, Sharavathi</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-10-01 19:22:18</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="NA24B036">
+      <data key="d0">Harsh Solanki</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">NA</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Aero club dc, Ibot dc, Shaastra fin coord, Ai contingent</data>
+      <data key="d5">Brahmaputra, Ganga, Mandakini B</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-10-01 20:23:48</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="AE25D014">
+      <data key="d0">George</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">AE</data>
+      <data key="d3">Ph.D.</data>
+      <data key="d4">IITCF (ISB) coordinator</data>
+      <data key="d5">Mahanadhi</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-10-01 23:37:52</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BE22B002">
+      <data key="d0">bharvi</data>
+      <data key="d1">Batch 2022</data>
+      <data key="d2">BE</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Igem, fine arts contingent, fashion contingent, music contingent</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">R Gouras - Vindhya</data>
+      <data key="d7">2026-10-01 23:58:03</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="BS22B050">
+      <data key="d0">Shreya JV</data>
+      <data key="d1">Batch 2022</data>
+      <data key="d2">BS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">iGEM</data>
+      <data key="d5">Swarnamukhi, Sharavathi</data>
+      <data key="d6">Sri Guru Raghavendra</data>
+      <data key="d7">2026-10-02 00:09:32</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME25M097">
+      <data key="d0">K Rajavardhan</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">ME</data>
+      <data key="d3">M.Tech</data>
+      <data key="d4">MEA association super cordinator</data>
+      <data key="d5">Krishna</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-10-02 00:23:26</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ME18D005">
+      <data key="d0">Krunal Panchal</data>
+      <data key="d1">Batch 2018</data>
+      <data key="d2">ME</data>
+      <data key="d3">Ph.D.</data>
+      <data key="d4">Finance Officer in IITCF</data>
+      <data key="d5">Ganga, Mahanadhi, Tamiraparani, Bhadra</data>
+      <data key="d6">R Gouras - Himalaya</data>
+      <data key="d7">2026-10-02 01:52:23</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="CS24B028">
+      <data key="d0">Manoj Sohan Gajula</data>
+      <data key="d1">Batch 2024</data>
+      <data key="d2">CS</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Avanti Mentor, Programming Club DC</data>
+      <data key="d5">Brahmaputra, Godavari, Mandakini B</data>
+      <data key="d6">Neelkesh</data>
+      <data key="d7">2026-10-02 13:28:13</data>
+      <data key="d8">True</data>
+    </node>
+    <node id="ED25B006">
+      <data key="d0">Akshay K C</data>
+      <data key="d1">Batch 2025</data>
+      <data key="d2">ED</data>
+      <data key="d3">B.Tech/Dual</data>
+      <data key="d4">Horizon, Anveshak, Evolve, iBot PM (Project Falcon)</data>
+      <data key="d5">Cauvery, Mandakini B</data>
+      <data key="d6">Unknown</data>
+      <data key="d7">2026-10-05 21:33:20</data>
+      <data key="d8">True</data>
+    </node>
+    <edge source="ME24B155" target="ME24B156">
+      <data key="d9">2026-09-30 20:49:00</data>
+    </edge>
+    <edge source="ME24B155" target="ME24B153">
+      <data key="d9">2026-09-30 20:50:22</data>
+    </edge>
+    <edge source="ME24B155" target="CE24B055">
+      <data key="d9">2026-09-30 20:57:12</data>
+    </edge>
+    <edge source="ME24B155" target="EP24B039">
+      <data key="d9">2026-09-30 21:01:42</data>
+    </edge>
+    <edge source="ME24B155" target="EE25B055">
+      <data key="d9">2026-09-30 21:02:14</data>
+    </edge>
+    <edge source="ME24B155" target="CE24B096">
+      <data key="d9">2026-09-30 21:16:23</data>
+    </edge>
+    <edge source="ME24B155" target="ED24B054">
+      <data key="d9">2026-09-30 21:25:23</data>
+    </edge>
+    <edge source="ORIGIN" target="ME24B155">
+      <data key="d9">2026-09-30 15:46:00</data>
+    </edge>
+    <edge source="ORIGIN" target="ME26B105">
+      <data key="d9">2026-09-30 15:47:00</data>
+    </edge>
+    <edge source="ORIGIN" target="EP23B050">
+      <data key="d9">2026-09-30 15:49:10</data>
+    </edge>
+    <edge source="ORIGIN" target="ME24B133">
+      <data key="d9">2026-09-30 15:51:14</data>
+    </edge>
+    <edge source="ORIGIN" target="BE23B030">
+      <data key="d9">2026-09-30 15:51:36</data>
+    </edge>
+    <edge source="ORIGIN" target="MD23B015">
+      <data key="d9">2026-09-30 15:52:14</data>
+    </edge>
+    <edge source="ORIGIN" target="MD24B010">
+      <data key="d9">2026-09-30 15:59:39</data>
+    </edge>
+    <edge source="ORIGIN" target="MD23B031">
+      <data key="d9">2026-09-30 16:12:54</data>
+    </edge>
+    <edge source="ORIGIN" target="CH24B020">
+      <data key="d9">2026-09-30 16:14:12</data>
+    </edge>
+    <edge source="ORIGIN" target="EE25B007">
+      <data key="d9">2026-09-30 16:15:09</data>
+    </edge>
+    <edge source="ORIGIN" target="MD24B024">
+      <data key="d9">2026-09-30 16:17:05</data>
+    </edge>
+    <edge source="ORIGIN" target="BS24B005">
+      <data key="d9">2026-09-30 16:21:35</data>
+    </edge>
+    <edge source="ORIGIN" target="EP24B002">
+      <data key="d9">2026-09-30 16:24:33</data>
+    </edge>
+    <edge source="ORIGIN" target="BS24B036">
+      <data key="d9">2026-09-30 16:29:02</data>
+    </edge>
+    <edge source="ORIGIN" target="NA25B021">
+      <data key="d9">2026-09-30 16:39:11</data>
+    </edge>
+    <edge source="ORIGIN" target="ED25B036">
+      <data key="d9">2026-09-30 16:40:35</data>
+    </edge>
+    <edge source="ORIGIN" target="NA25B005">
+      <data key="d9">2026-09-30 16:41:43</data>
+    </edge>
+    <edge source="ORIGIN" target="CH23B028">
+      <data key="d9">2026-09-30 16:43:01</data>
+    </edge>
+    <edge source="ORIGIN" target="AM25B129">
+      <data key="d9">2026-09-30 16:45:44</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B169">
+      <data key="d9">2026-09-30 16:45:56</data>
+    </edge>
+    <edge source="ORIGIN" target="AE23B013">
+      <data key="d9">2026-09-30 16:47:56</data>
+    </edge>
+    <edge source="ORIGIN" target="MM24B043">
+      <data key="d9">2026-09-30 16:48:58</data>
+    </edge>
+    <edge source="ORIGIN" target="AM25B135">
+      <data key="d9">2026-09-30 16:50:08</data>
+    </edge>
+    <edge source="ORIGIN" target="MD24B001">
+      <data key="d9">2026-09-30 16:50:17</data>
+    </edge>
+    <edge source="ORIGIN" target="MD24B006">
+      <data key="d9">2026-09-30 16:54:21</data>
+    </edge>
+    <edge source="ORIGIN" target="MD23B034">
+      <data key="d9">2026-09-30 17:07:06</data>
+    </edge>
+    <edge source="ORIGIN" target="NA24B035">
+      <data key="d9">2026-09-30 17:17:27</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B159">
+      <data key="d9">2026-09-30 17:21:25</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B154">
+      <data key="d9">2026-09-30 17:26:03</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B185">
+      <data key="d9">2026-09-30 17:32:23</data>
+    </edge>
+    <edge source="ORIGIN" target="NA23B014">
+      <data key="d9">2026-09-30 17:39:02</data>
+    </edge>
+    <edge source="ORIGIN" target="MM23B080">
+      <data key="d9">2026-09-30 17:40:00</data>
+    </edge>
+    <edge source="ORIGIN" target="ED25B027">
+      <data key="d9">2026-09-30 17:51:10</data>
+    </edge>
+    <edge source="ORIGIN" target="BE24B038">
+      <data key="d9">2026-09-30 17:59:45</data>
+    </edge>
+    <edge source="ORIGIN" target="CE24B036">
+      <data key="d9">2026-09-30 18:02:58</data>
+    </edge>
+    <edge source="ORIGIN" target="AM25B128">
+      <data key="d9">2026-09-30 18:08:35</data>
+    </edge>
+    <edge source="ORIGIN" target="EE23B110">
+      <data key="d9">2026-09-30 18:19:11</data>
+    </edge>
+    <edge source="ORIGIN" target="MM24B053">
+      <data key="d9">2026-09-30 18:21:42</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B172">
+      <data key="d9">2026-09-30 19:01:18</data>
+    </edge>
+    <edge source="ORIGIN" target="BE24B015">
+      <data key="d9">2026-09-30 19:44:26</data>
+    </edge>
+    <edge source="ORIGIN" target="BS22B001">
+      <data key="d9">2026-09-30 19:58:17</data>
+    </edge>
+    <edge source="ORIGIN" target="CS24B062">
+      <data key="d9">2026-09-30 22:30:42</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B073">
+      <data key="d9">2026-09-30 22:41:12</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B014">
+      <data key="d9">2026-10-01 01:51:51</data>
+    </edge>
+    <edge source="ORIGIN" target="BE24B028">
+      <data key="d9">2026-10-01 06:39:28</data>
+    </edge>
+    <edge source="ORIGIN" target="AE25D012">
+      <data key="d9">2026-10-01 07:21:45</data>
+    </edge>
+    <edge source="ORIGIN" target="AE25D406">
+      <data key="d9">2026-10-01 07:39:32</data>
+    </edge>
+    <edge source="ORIGIN" target="AE25S018">
+      <data key="d9">2026-10-01 08:20:56</data>
+    </edge>
+    <edge source="ORIGIN" target="AM25S005">
+      <data key="d9">2026-10-01 08:41:05</data>
+    </edge>
+    <edge source="ORIGIN" target="AE25S028">
+      <data key="d9">2026-10-01 11:15:43</data>
+    </edge>
+    <edge source="ORIGIN" target="AE24S021">
+      <data key="d9">2026-10-01 11:18:42</data>
+    </edge>
+    <edge source="ORIGIN" target="EP24B022">
+      <data key="d9">2026-10-01 11:51:18</data>
+    </edge>
+    <edge source="ORIGIN" target="MD24B021">
+      <data key="d9">2026-10-01 11:53:52</data>
+    </edge>
+    <edge source="ORIGIN" target="AE26D405">
+      <data key="d9">2026-10-01 12:52:46</data>
+    </edge>
+    <edge source="ORIGIN" target="ME23B248">
+      <data key="d9">2026-10-01 19:22:18</data>
+    </edge>
+    <edge source="ORIGIN" target="AE25D014">
+      <data key="d9">2026-10-01 23:37:52</data>
+    </edge>
+    <edge source="ORIGIN" target="BE22B002">
+      <data key="d9">2026-10-01 23:58:03</data>
+    </edge>
+    <edge source="ORIGIN" target="ED25B006">
+      <data key="d9">2026-10-05 21:33:20</data>
+    </edge>
+    <edge source="ME26B105" target="ME26B137">
+      <data key="d9">2026-09-30 16:48:52</data>
+    </edge>
+    <edge source="ME26B105" target="ME26B106">
+      <data key="d9">2026-09-30 17:01:53</data>
+    </edge>
+    <edge source="ME26B105" target="ME26B104">
+      <data key="d9">2026-09-30 17:02:21</data>
+    </edge>
+    <edge source="ME26B105" target="ME26B107">
+      <data key="d9">2026-09-30 17:51:12</data>
+    </edge>
+    <edge source="ME26B105" target="ME26B102">
+      <data key="d9">2026-09-30 18:23:44</data>
+    </edge>
+    <edge source="ME24B133" target="CE24B057">
+      <data key="d9">2026-09-30 16:11:00</data>
+    </edge>
+    <edge source="ME24B133" target="EE24B059">
+      <data key="d9">2026-09-30 16:33:50</data>
+    </edge>
+    <edge source="ME24B133" target="CS23B062">
+      <data key="d9">2026-09-30 16:35:25</data>
+    </edge>
+    <edge source="ME24B133" target="ME24B150">
+      <data key="d9">2026-09-30 16:45:36</data>
+    </edge>
+    <edge source="ME24B133" target="EE24B001">
+      <data key="d9">2026-09-30 17:37:19</data>
+    </edge>
+    <edge source="ME24B133" target="ME24B126">
+      <data key="d9">2026-09-30 18:05:30</data>
+    </edge>
+    <edge source="BE23B030" target="BS23B008">
+      <data key="d9">2026-09-30 17:15:15</data>
+    </edge>
+    <edge source="CH24B020" target="ME24B099">
+      <data key="d9">2026-09-30 17:09:13</data>
+    </edge>
+    <edge source="EE25B007" target="AM25B102">
+      <data key="d9">2026-09-30 16:30:09</data>
+    </edge>
+    <edge source="MD24B024" target="NA24B016">
+      <data key="d9">2026-10-01 12:50:49</data>
+    </edge>
+    <edge source="MM24B053" target="MM24B012">
+      <data key="d9">2026-09-30 16:18:09</data>
+    </edge>
+    <edge source="MD23B034" target="CE23B013">
+      <data key="d9">2026-09-30 16:21:44</data>
+    </edge>
+    <edge source="MD23B034" target="MD23B035">
+      <data key="d9">2026-09-30 16:24:01</data>
+    </edge>
+    <edge source="MD23B034" target="EE23B011">
+      <data key="d9">2026-09-30 17:00:01</data>
+    </edge>
+    <edge source="MD23B035" target="PH22B001">
+      <data key="d9">2026-09-30 16:53:26</data>
+    </edge>
+    <edge source="BS24B036" target="CS24B028">
+      <data key="d9">2026-10-02 13:28:13</data>
+    </edge>
+    <edge source="AM25B102" target="AM25B103">
+      <data key="d9">2026-09-30 16:36:09</data>
+    </edge>
+    <edge source="ME26B137" target="ME26B116">
+      <data key="d9">2026-09-30 16:55:07</data>
+    </edge>
+    <edge source="ME26B104" target="ME26B136">
+      <data key="d9">2026-10-01 00:19:31</data>
+    </edge>
+    <edge source="NA24B035" target="NA24B036">
+      <data key="d9">2026-10-01 20:23:48</data>
+    </edge>
+    <edge source="ME23B073" target="EP22B024">
+      <data key="d9">2026-09-30 23:05:27</data>
+    </edge>
+    <edge source="AE25D014" target="ME25M097">
+      <data key="d9">2026-10-02 00:23:26</data>
+    </edge>
+    <edge source="AE25D014" target="ME18D005">
+      <data key="d9">2026-10-02 01:52:23</data>
+    </edge>
+    <edge source="BE22B002" target="BS22B050">
+      <data key="d9">2026-10-02 00:09:32</data>
+    </edge>
+  </graph>
+</graphml>

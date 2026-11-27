@@ -1,0 +1,8 @@
+My main contributions were:
+
+1) Brainstorming: I helped come up with the different approaches for collecting data (open form for everyone + form for cultural contingents).
+2) Data collection: I forwarded the WhatsApp message with the form for both approaches. I messaged people personally and asked people to fill the form, especially for the cultural contingents approach.
+3) Data clean-up: I did the initial data clean-up manually using Google Sheets, removing any errors in roll numbers and filtering out joke responses (initial_clean_data.csv).
+4) Data visualisation in Gephi: I created an edge list from the cleaned-up data using Claude (https://claude.ai/share/d41fd6e0-0b07-48a3-b318-065ad4226de8). I then visualised the graph using Gephi (partitioned using modularity). Gephi file is attached (friends.gephi).
+5) Final image: Wrote a new script with the help of Claude to create the final image with the required specifications (font size + colorblind friendly colours).
+5) Presentation and report: I helped make the presentation. I wrote the entire report.

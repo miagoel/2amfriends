@@ -1,0 +1,13 @@
+# ID5080 Project 3 - Et tu, Amicus?
+# Python 3.12 (3.11 or newer is needed for pandas 3).
+# Install with:  pip install -r requirements.txt
+# These are the exact versions every number in the report was produced with.
+networkx==3.7
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
+pyvis==0.3.2
+tqdm==4.70.1
+# only for final_poster.py --check (greyscale / colour-blind previews)
+pillow==13.0.0
