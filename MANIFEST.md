@@ -40,5 +40,5 @@ All added manually.
 - `Progress Document.pdf`: progress report
 
 ## `members/`: the contributions of each member
-These files are not as cleanly maintained/they will probably throw up errors if you try to run them because they were copy pasted from a different path
+These files are not as cleanly maintained/they will probably throw up errors if you try to run them because they were copy pasted from a different path.
 They are indicative of individual contributions
